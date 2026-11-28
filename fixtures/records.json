@@ -29,6 +29,12 @@
       "issuer": "派工目录",
       "subject": "emp-32",
       "label": "蒋人员"
+    },
+    {
+      "id": "p-33",
+      "issuer": "派工目录",
+      "subject": "emp-33",
+      "label": "荆人员"
     }
   ],
   "staff_roster": [
@@ -49,6 +55,16 @@
       "sites": [
         "X",
         "Y"
+      ],
+      "started": "2031-06-01T09:00:00+08:00",
+      "ends": "2031-06-20T09:00:00+08:00"
+    },
+    {
+      "id": "ro-33",
+      "person": "p-33",
+      "org": "org-north",
+      "sites": [
+        "X"
       ],
       "started": "2031-06-01T09:00:00+08:00",
       "ends": "2031-06-20T09:00:00+08:00"
@@ -96,9 +112,26 @@
       "received_at": "2031-06-03T09:00:00+08:00"
     },
     {
-      "id": "dv-12",
+      "id": "dv-add",
       "visit": "v-11",
       "version": 2,
+      "resident": "p-17",
+      "org": "org-north",
+      "staff": [
+        "p-31",
+        "p-33"
+      ],
+      "site": "X",
+      "begins": "2031-06-04T10:00:00+08:00",
+      "ends": "2031-06-04T11:00:00+08:00",
+      "phrase": "青瓦与松针",
+      "state": "planned",
+      "received_at": "2031-06-04T10:02:00+08:00"
+    },
+    {
+      "id": "dv-12",
+      "visit": "v-11",
+      "version": 3,
       "resident": "p-17",
       "org": "org-west",
       "staff": [
@@ -172,6 +205,13 @@
       "source": "民事登记",
       "device": "kiosk-Y",
       "checked_at": "2031-06-05T10:51:00+08:00"
+    },
+    {
+      "id": "rc-15",
+      "subject": "emp-33",
+      "source": "派工目录",
+      "device": "van-N",
+      "checked_at": "2031-06-04T10:03:00+08:00"
     }
   ],
   "visit_intents": [
@@ -192,9 +232,17 @@
       "at": "2031-06-04T10:01:00+08:00"
     },
     {
-      "id": "yes-C",
+      "id": "yes-add",
       "visit": "v-11",
       "version": 2,
+      "check": "rc-15",
+      "channel": "worker",
+      "at": "2031-06-04T10:03:00+08:00"
+    },
+    {
+      "id": "yes-C",
+      "visit": "v-11",
+      "version": 3,
       "check": "rc-13",
       "channel": "worker",
       "at": "2031-06-04T10:09:00+08:00"
@@ -204,7 +252,7 @@
     {
       "id": "dp-991",
       "visit": "v-11",
-      "version": 1,
+      "version": 2,
       "staff": "p-31",
       "committed_at": "2031-06-04T10:04:00+08:00",
       "received_at": "2031-06-04T10:20:00+08:00"
@@ -214,7 +262,7 @@
     {
       "id": "rep-1",
       "visit": "v-11",
-      "version": 1,
+      "version": 2,
       "person": "p-31",
       "dispatch_ref": "dp-991",
       "at": "2031-06-04T10:49:00+08:00",
