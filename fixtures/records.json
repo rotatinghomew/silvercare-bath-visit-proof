@@ -1,0 +1,233 @@
+{
+  "people": [
+    {
+      "id": "p-17",
+      "issuer": "民事登记",
+      "subject": "cust-17",
+      "label": "林住户"
+    },
+    {
+      "id": "p-21",
+      "issuer": "民事登记",
+      "subject": "cust-21",
+      "label": "周联系人"
+    },
+    {
+      "id": "p-38",
+      "issuer": "民事登记",
+      "subject": "cust-38",
+      "label": "谭住户"
+    },
+    {
+      "id": "p-31",
+      "issuer": "派工目录",
+      "subject": "emp-21",
+      "label": "周人员"
+    },
+    {
+      "id": "p-32",
+      "issuer": "派工目录",
+      "subject": "emp-32",
+      "label": "蒋人员"
+    }
+  ],
+  "staff_roster": [
+    {
+      "id": "ro-31",
+      "person": "p-31",
+      "org": "org-north",
+      "sites": [
+        "X"
+      ],
+      "started": "2031-06-01T09:00:00+08:00",
+      "ends": "2031-06-20T09:00:00+08:00"
+    },
+    {
+      "id": "ro-32",
+      "person": "p-32",
+      "org": "org-west",
+      "sites": [
+        "X",
+        "Y"
+      ],
+      "started": "2031-06-01T09:00:00+08:00",
+      "ends": "2031-06-20T09:00:00+08:00"
+    }
+  ],
+  "resident_mandates": [
+    {
+      "id": "m-1",
+      "principal": "p-17",
+      "representative": "p-21",
+      "service_ids": [
+        "v-11"
+      ],
+      "scope": "visit_confirmation",
+      "starts": "2031-06-01T09:00:00+08:00",
+      "ends": "2031-06-07T09:00:00+08:00"
+    },
+    {
+      "id": "m-2",
+      "principal": "p-38",
+      "representative": "p-21",
+      "service_ids": [
+        "v-12"
+      ],
+      "scope": "appointment_lookup",
+      "starts": "2031-06-01T09:00:00+08:00",
+      "ends": "2031-06-12T09:00:00+08:00"
+    }
+  ],
+  "dispatch_versions": [
+    {
+      "id": "dv-11",
+      "visit": "v-11",
+      "version": 1,
+      "resident": "p-17",
+      "org": "org-north",
+      "staff": [
+        "p-31"
+      ],
+      "site": "X",
+      "begins": "2031-06-04T10:00:00+08:00",
+      "ends": "2031-06-04T11:00:00+08:00",
+      "phrase": "青瓦与松针",
+      "state": "planned",
+      "received_at": "2031-06-03T09:00:00+08:00"
+    },
+    {
+      "id": "dv-12",
+      "visit": "v-11",
+      "version": 2,
+      "resident": "p-17",
+      "org": "org-west",
+      "staff": [
+        "p-32"
+      ],
+      "site": "X",
+      "begins": "2031-06-04T10:00:00+08:00",
+      "ends": "2031-06-04T11:00:00+08:00",
+      "phrase": "银杏与圆窗",
+      "state": "planned",
+      "received_at": "2031-06-04T10:06:00+08:00"
+    },
+    {
+      "id": "dv-13",
+      "visit": "v-12",
+      "version": 1,
+      "resident": "p-38",
+      "org": "org-west",
+      "staff": [
+        "p-32"
+      ],
+      "site": "Y",
+      "begins": "2031-06-05T11:00:00+08:00",
+      "ends": "2031-06-05T11:50:00+08:00",
+      "phrase": "桥边蒲扇",
+      "state": "planned",
+      "received_at": "2031-06-04T09:00:00+08:00"
+    },
+    {
+      "id": "dv-14",
+      "visit": "v-12",
+      "version": 2,
+      "resident": "p-38",
+      "org": "org-west",
+      "staff": [
+        "p-32"
+      ],
+      "site": "Y",
+      "begins": "2031-06-05T11:00:00+08:00",
+      "ends": "2031-06-05T11:50:00+08:00",
+      "phrase": "桥边蒲扇",
+      "state": "cancelled",
+      "received_at": "2031-06-05T10:53:00+08:00"
+    }
+  ],
+  "registry_checks": [
+    {
+      "id": "rc-11",
+      "subject": "cust-21",
+      "source": "民事登记",
+      "device": "handheld-A",
+      "checked_at": "2031-06-04T09:55:00+08:00"
+    },
+    {
+      "id": "rc-12",
+      "subject": "emp-21",
+      "source": "派工目录",
+      "device": "van-N",
+      "checked_at": "2031-06-04T09:57:00+08:00"
+    },
+    {
+      "id": "rc-13",
+      "subject": "emp-32",
+      "source": "派工目录",
+      "device": "van-W",
+      "checked_at": "2031-06-04T10:08:00+08:00"
+    },
+    {
+      "id": "rc-14",
+      "subject": "cust-38",
+      "source": "民事登记",
+      "device": "kiosk-Y",
+      "checked_at": "2031-06-05T10:51:00+08:00"
+    }
+  ],
+  "visit_intents": [
+    {
+      "id": "yes-A",
+      "visit": "v-11",
+      "version": 1,
+      "check": "rc-11",
+      "channel": "resident",
+      "at": "2031-06-04T10:01:00+08:00"
+    },
+    {
+      "id": "yes-B",
+      "visit": "v-11",
+      "version": 1,
+      "check": "rc-12",
+      "channel": "worker",
+      "at": "2031-06-04T10:01:00+08:00"
+    },
+    {
+      "id": "yes-C",
+      "visit": "v-11",
+      "version": 2,
+      "check": "rc-13",
+      "channel": "worker",
+      "at": "2031-06-04T10:09:00+08:00"
+    }
+  ],
+  "dispatch_receipts": [
+    {
+      "id": "dp-991",
+      "visit": "v-11",
+      "version": 1,
+      "staff": "p-31",
+      "committed_at": "2031-06-04T10:04:00+08:00",
+      "received_at": "2031-06-04T10:20:00+08:00"
+    }
+  ],
+  "field_reports": [
+    {
+      "id": "rep-1",
+      "visit": "v-11",
+      "version": 1,
+      "person": "p-31",
+      "dispatch_ref": "dp-991",
+      "at": "2031-06-04T10:49:00+08:00",
+      "received_at": "2031-06-04T12:13:00+08:00"
+    },
+    {
+      "id": "rep-2",
+      "visit": "v-12",
+      "version": 1,
+      "person": "p-32",
+      "dispatch_ref": null,
+      "at": "2031-06-05T11:51:00+08:00",
+      "received_at": "2031-06-05T12:03:00+08:00"
+    }
+  ]
+}

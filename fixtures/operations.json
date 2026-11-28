@@ -1,0 +1,28 @@
+{
+  "open-visit": {
+    "fields": [
+      "visit",
+      "version",
+      "staff"
+    ],
+    "lost_replies": [
+      "start-from-van-N"
+    ]
+  },
+  "cancel-assignment": {
+    "fields": [
+      "visit",
+      "version"
+    ],
+    "lost_replies": []
+  },
+  "finish-visit": {
+    "fields": [
+      "visit",
+      "version",
+      "recorded_by",
+      "dispatch_ref"
+    ],
+    "lost_replies": []
+  }
+}
